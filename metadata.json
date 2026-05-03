@@ -1,0 +1,12 @@
+{
+  "name": "SwiftTransit - Smart Bus Tracker",
+  "description": "Real-time simulated bus tracking dashboard for Delhi-Gurugram routes with live GPS movement and arrival estimates.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "real-time tracking",
+    "transit simulation",
+    "interactive maps"
+  ]
+}
